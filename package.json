@@ -1,0 +1,40 @@
+{
+	"name": "wp-gutenberg-blocks",
+	"version": "1.0.0",
+	"description": "Some native Gutenberg blocks to be used in WordPress projects.",
+	"author": "René J. Peter",
+	"license": "GPL-2.0-or-later",
+	"keywords": [
+		"gutenberg",
+		"wordpress",
+		"block",
+		"weather",
+		"map",
+		"leaflet"
+	],
+	"main": "build/index.js",
+	"scripts": {
+		"build": "wp-scripts build --webpack-copy-php --blocks-manifest",
+		"start": "wp-scripts start --webpack-copy-php --blocks-manifest",
+		"format": "wp-scripts format",
+		"lint:css": "wp-scripts lint-style",
+		"lint:js": "wp-scripts lint-js",
+		"packages-update": "wp-scripts packages-update",
+		"plugin-zip": "wp-scripts plugin-zip",
+		"env:start": "wp-env start",
+		"env:stop": "wp-env stop"
+	},
+	"dependencies": {
+		"@wordpress/block-editor": "15.23.0",
+		"@wordpress/blocks": "15.23.0",
+		"@wordpress/components": "36.1.0",
+		"@wordpress/element": "8.2.0",
+		"@wordpress/i18n": "6.23.0",
+		"@wordpress/server-side-render": "6.26.0",
+		"leaflet": "^1.9.4"
+	},
+	"devDependencies": {
+		"@wordpress/env": "^10.15.0",
+		"@wordpress/scripts": "^32.6.0"
+	}
+}

@@ -1,0 +1,16 @@
+/**
+ * Front-end + editor layout for the Map block.
+ *
+ * Leaflet's own CSS (tiles, controls, attribution) is bundled separately via
+ * map-core.js; this file only handles the block container.
+ */
+.wp-block-rjp-map {
+
+	.rjp-map__canvas {
+		width: 100%;
+		min-height: 150px;
+		border-radius: 4px;
+		overflow: hidden;
+		z-index: 0; // Keep tiles/controls below the editor chrome.
+	}
+}

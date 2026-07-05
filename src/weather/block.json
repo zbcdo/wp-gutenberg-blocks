@@ -1,0 +1,50 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "rjp/weather",
+	"version": "1.0.0",
+	"title": "Weather Widget",
+	"category": "widgets",
+	"icon": "cloud",
+	"description": "Shows current weather and an optional 3-day forecast for a location. Uses OpenWeatherMap when a key is set, otherwise the keyless Open-Meteo API.",
+	"keywords": [ "weather", "forecast", "temperature" ],
+	"example": {
+		"attributes": {
+			"location": "Berlin,DE",
+			"units": "metric",
+			"showForecast": true
+		}
+	},
+	"attributes": {
+		"location": {
+			"type": "string",
+			"default": "Berlin,DE"
+		},
+		"units": {
+			"type": "string",
+			"enum": [ "metric", "imperial" ],
+			"default": "metric"
+		},
+		"showForecast": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"color": {
+			"background": true,
+			"text": true
+		}
+	},
+	"textdomain": "rjp-blocks",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php"
+}

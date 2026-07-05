@@ -1,0 +1,8 @@
+/**
+ * Editor-only tweaks for the Weather block.
+ *
+ * Keep the ServerSideRender preview from collapsing while it loads.
+ */
+.wp-block-rjp-weather .components-server-side-render {
+	min-height: 6rem;
+}

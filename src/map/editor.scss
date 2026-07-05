@@ -1,0 +1,8 @@
+/**
+ * Editor-only tweaks for the Map block.
+ *
+ * Prevent the block's click-to-select behaviour from swallowing map drags.
+ */
+.wp-block-rjp-map .rjp-map__canvas {
+	cursor: grab;
+}

@@ -1,0 +1,55 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "rjp/map",
+	"version": "1.0.0",
+	"title": "Map Display",
+	"category": "embed",
+	"icon": "location-alt",
+	"description": "Displays an interactive Leaflet map with OpenStreetMap tiles and a labelled marker. No API key required.",
+	"keywords": [ "map", "leaflet", "openstreetmap", "location" ],
+	"example": {
+		"attributes": {
+			"latitude": 48.8584,
+			"longitude": 2.2945,
+			"zoom": 14,
+			"markerLabel": "Eiffel Tower",
+			"height": 360
+		}
+	},
+	"attributes": {
+		"latitude": {
+			"type": "number",
+			"default": 51.505
+		},
+		"longitude": {
+			"type": "number",
+			"default": -0.09
+		},
+		"zoom": {
+			"type": "number",
+			"default": 13
+		},
+		"markerLabel": {
+			"type": "string",
+			"default": ""
+		},
+		"height": {
+			"type": "number",
+			"default": 400
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": {
+			"margin": true
+		}
+	},
+	"textdomain": "rjp-blocks",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js",
+	"viewStyle": "file:./view.css"
+}
